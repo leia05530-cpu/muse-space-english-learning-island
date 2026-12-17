@@ -1,0 +1,8 @@
+{
+  "description": "英语学习空间：每日单词闪卡、测验、错题本、间隔重复、分级词库、学习打卡。",
+  "entry": "client/dist/index.html",
+  "name": "英语学习岛",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "english-learning-island"
+}

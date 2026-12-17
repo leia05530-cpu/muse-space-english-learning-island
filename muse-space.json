@@ -1,0 +1,26 @@
+{
+  "author": {
+    "inviteCode": "",
+    "links": {
+      "bilibili": "",
+      "douyin": "",
+      "x": "",
+      "xiaohongshu": ""
+    },
+    "name": "leia05530-cpu"
+  },
+  "category": "学习",
+  "cover": "screenshots/01.png",
+  "name": "英语学习岛",
+  "requiredApps": [],
+  "spec": "1",
+  "summary": "闪卡、测验与错题回流，每天背好英语单词",
+  "tags": [
+    "英语学习",
+    "单词闪卡",
+    "间隔重复",
+    "四六级",
+    "雅思"
+  ],
+  "version": "1.0.0"
+}
